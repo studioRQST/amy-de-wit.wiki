@@ -13,4 +13,4 @@ Rosa:
 Joelle:
 1. Vandaag zijn begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
 2. Ik heb zojuist het project opgezet in Nuxt, het projectboard opgesteld en begonnen met het oppakken van tickets.
-3. -
+3. Geen problemen.
