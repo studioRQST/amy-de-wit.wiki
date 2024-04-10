@@ -4,7 +4,7 @@ Tijdens onze daily stand up die elke maandag, woensdag en vrijdag word gehouden 
 2. Wat ben ik van plan te gaan doen tot de volgende meeting?
 3. Loop ik ergens tegen aan, waar ik hulp bij nodig heb?
 
-## 10/04
+## 10-04
 Rosa:
 1.
 2.
