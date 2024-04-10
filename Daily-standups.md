@@ -6,11 +6,11 @@ Tijdens onze daily stand up die elke maandag, woensdag en vrijdag word gehouden 
 
 ## 10-04
 Rosa:
-1.
+1. Vandaag zijn we begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
 2.
 3.
 
 Joelle:
-1. Vandaag zijn begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
+1. Vandaag zijn we begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
 2. Ik heb zojuist het project opgezet in Nuxt, het projectboard opgesteld en begonnen met het oppakken van tickets.
 3. Geen problemen.
