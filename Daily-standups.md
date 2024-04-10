@@ -1,5 +1,16 @@
 Tijdens onze daily stand up die elke maandag, woensdag en vrijdag word gehouden geven wij antwoord op de volgende vragen:
 
-- Wat heb ik kunnen doen sinds de vorige meeting?
-- Wat ben ik van plan te gaan doen tot de volgende meeting?
-- Loop ik ergens tegen aan, waar ik hulp bij nodig heb?
+1. Wat heb ik kunnen doen sinds de vorige meeting?
+2. Wat ben ik van plan te gaan doen tot de volgende meeting?
+3. Loop ik ergens tegen aan, waar ik hulp bij nodig heb?
+
+## 10/04
+Rosa:
+1.
+2.
+3.
+
+Joelle:
+1. Vandaag zijn begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
+2. Ik heb zojuist het project opgezet in Nuxt, het projectboard opgesteld en begonnen met het oppakken van tickets.
+3. -
