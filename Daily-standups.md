@@ -7,8 +7,8 @@ Tijdens onze daily stand up die elke maandag, woensdag en vrijdag word gehouden 
 ## 10-04
 Rosa:
 1. Vandaag zijn we begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
-2.
-3.
+2. Huisstijl handboek klaar zetten voor het ontwerpen in Figma
+3. Geen problemen
 
 Joelle:
 1. Vandaag zijn we begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
@@ -17,6 +17,9 @@ Joelle:
 
 ## 12-04
 Rosa: 
+1. Eerste opzet ontwerp nieuwe website af
+2. Design bespreken met de opdrachtgever (Amy)
+3. het binnen halen van nieuwe klanten
 
 Joelle: 
 1. Het project staat live op Vercel. 
@@ -25,9 +28,9 @@ Joelle:
 
 ## 15-04
 Rosa:
-1.
-2.
-3.
+1. Het bestuderen van social media, en hoe we hier klanten uit kunnen krijgen
+2. Responsive design ontwerpen voor de website van Amy
+3. Geen problemen
 
 Joelle: 
 1. 
