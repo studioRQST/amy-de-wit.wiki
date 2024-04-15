@@ -19,7 +19,7 @@ Joelle:
 Rosa: 
 1. Eerste opzet ontwerp nieuwe website af
 2. Design bespreken met de opdrachtgever (Amy)
-3. het binnen halen van nieuwe klanten
+3. Het binnen halen van nieuwe klanten
 
 Joelle: 
 1. Het project staat live op Vercel. 
