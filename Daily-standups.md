@@ -14,3 +14,22 @@ Joelle:
 1. Vandaag zijn we begonnen met het inzetten van de daily standups voor het project massagepraktijk Amy de Wit.
 2. Ik heb zojuist het project opgezet in Nuxt, het projectboard opgesteld en begonnen met het oppakken van tickets.
 3. Geen problemen.
+
+## 12-04
+Rosa: 
+
+Joelle: 
+1. Het project staat live op Vercel. 
+2. Ik ben de komende dagen druk met verhuizen, dus heb wat minder tijd voor het project.
+3. Ik wil zo snel mogelijk mijn verhuizing afronden zodat ik mijn volle focus weer op het project kan hebben. 
+
+## 15-04
+Rosa:
+1.
+2.
+3.
+
+Joelle: 
+1. 
+2.
+3.
