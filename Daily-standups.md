@@ -33,6 +33,9 @@ Rosa:
 3. Geen problemen
 
 Joelle: 
-1. 
-2.
-3.
+1. Ik heb een begin gemaakt aan de navbar. 
+2. De navbar is inmiddels af en gebouwd met html en css, nu wil ik verder gaan met de footer te bouwen.
+3. Geen problemen.
+
+## 17-04
+Vandaag hebben we gezamenlijk gewerkt aan opdrachten voor de minor ondernemerschap. 
