@@ -51,7 +51,7 @@ Joelle
 2. Tablet wil ik af hebben zodat ik aan de grotere schermen kan werken.
 3. Geen problemen.
 
-## 24-4 
+## 24-04 
 Rosa:
 
 Joelle:
