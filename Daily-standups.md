@@ -39,3 +39,39 @@ Joelle:
 
 ## 17-04
 Vandaag hebben we gezamenlijk gewerkt aan opdrachten voor de minor ondernemerschap. 
+
+## 19-04
+Vandaag hebben we niet aan het project gewerkt, Joelle zat in een verhuizing. 
+
+## 23-04
+Rosa:
+
+Joelle
+1. Vandaag zijn we begonnen met het responsive maken van Amy's website.
+2. Tablet wil ik af hebben zodat ik aan de grotere schermen kan werken.
+3. Geen problemen.
+
+## 24-4 
+Rosa:
+
+Joelle:
+1. Tablet is inmiddels af. 
+2. Ik ben begonnen met het responsive maken van de grotere schermen.
+3. Het was weer even wennen omdat het vorige project wij desktop first was gebouwd. Maar na even inkomen kon ik weer soepel te werk.
+
+## 26-04
+Rosa:
+
+Joelle: 
+1. Ik heb wat kleine aanpassingen gedaan aan het project studio RQST en aan de SEO gewerkt.
+2. Ik ga verder met het responsive maken van de website van Amy/
+3. Geen problemen.
+
+
+## 29-04
+Rosa:
+
+Joelle:
+1. Het responsive maken van de gehele website hebben we vandaag af gekregen.
+2. Nu gaan we verder met het animeren van de website.
+3.
