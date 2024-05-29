@@ -74,4 +74,21 @@ Rosa:
 Joelle:
 1. Het responsive maken van de gehele website hebben we vandaag af gekregen.
 2. Nu gaan we verder met het animeren van de website.
-3.
+3. Geen problemen
+
+## 01-04
+Rosa:
+
+Joelle: 
+1. Nog steeds druk bezig met het animeren van de website met GSAP.
+2. Snel verder met de animaties.
+3. Een leuke animatie kunnen maken on scroll waarmee die een tekst vult met een andere kleur, heb een klein beetje moeite dit geschikt te kunnen krijgen 
+   voor mobile.
+
+03-05
+Rosa:
+
+Joelle:
+1. Alle animaties zijn af.
+2. Een plan maken voor de laatste puntjes op de i. 
+3. Liep nergens tegen aan. 
