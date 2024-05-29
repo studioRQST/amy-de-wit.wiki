@@ -16,21 +16,21 @@ Top:
 Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om een duidelijkere onderlinge taakverdeling te maken. Dit gaan wij toepassen in alle projecten die nog volgen. De taakverdeling betekent dat iemand eindverantwoordelijke is. Dus het betekent niet dat alles individueel word gemaakt en bepaald. 
 
 Rosa
-- Design lead: Als leider van het ontwerpteam is zij verantwoordelijk voor het creëren van visuele concepten en merkidentiteiten voor websites. Ze werkt nauw samen met klanten om hun designbehoeften te begrijpen en te vertalen naar aantrekkelijke en functionele ontwerpen, en zorgt voor een consistente visuele uitstraling over alle projecten heen.
+- Design lead: Als leider van het ontwerpteam is Roisa verantwoordelijk voor het creëren van visuele concepten en merkidentiteiten voor websites. Ze werkt nauw samen met klanten om hun designbehoeften te begrijpen en te vertalen naar aantrekkelijke en functionele ontwerpen, en zorgt voor een consistente visuele uitstraling over alle projecten heen.
 - Branding: Branding omvat het ontwikkelen van de identiteit van een merk, inclusief het logo, kleurenschema, typografie en algehele uitstraling. Rosa is betrokken bij het creëren van sterke merkidentiteiten voor klanten, die hun unieke waarden en boodschappen weerspiegelen.
 - Marketing: Bezig houden met marketingactiviteiten om de diensten van het bedrijf te promoten. Dit kan het maken van marketingmateriaal, zoals brochures en advertenties, omvatten, evenals het ontwikkelen van online marketingstrategieën om potentiële klanten aan te trekken.
 - Content manager: Het beheren en creëren van inhoud voor websites. Dit omvat het schrijven van pakkende koppen, het produceren van boeiende teksten en het selecteren van relevante afbeeldingen en multimedia om de boodschap van de klant effectief over te brengen.
 
 Joelle
-- Development lead
-- Quality assurance
-- SEO
-- Project management
+- Development lead: Als leider van het development team is Joelle verantwoordelijk voor het leiden van het ontwikkelingsteam van het bedrijf. Haar taken omvatten het plannen en uitvoeren van de technische aspecten van websiteontwikkeling, het waarborgen van de kwaliteit van de code en het coördineren van projecten om ervoor te zorgen dat ze binnen de gestelde deadlines worden voltooid.
+- Quality assurance: Het waarborgen van de kwaliteit van de websites die het bedrijf ontwikkelt. Dit omvat het uitvoeren van tests en controles om ervoor te zorgen dat de websites goed functioneren, vrij zijn van bugs en voldoen aan de gestelde normen en specificaties.
+- SEO: Het implementeren van SEO-strategieën om ervoor te zorgen dat de websites die het bedrijf ontwikkelt goed scoren in zoekmachines zoals Google.
+- Project management: Het beheren van de ontwikkelingsprojecten van begin tot eind. Dit omvat het plannen van projecten, het toewijzen van taken aan het ontwikkelingsteam, het bewaken van de voortgang en het communiceren met klanten om ervoor te zorgen dat hun behoeften en verwachtingen worden vervuld.
 
 Samen:
-- Sales
-- Offertes
+- Sales: We werken samen aan verkoopactiviteiten, zoals het identificeren van potentiële klanten, het geven van presentaties en het onderhandelen over contracten. Ze zijn verantwoordelijk voor het genereren van nieuwe zakelijke kansen voor het bedrijf.
+- Offertes: We zijn samen verantwoordelijk voor het opstellen van offertes voor potentiële klanten. Ze beoordelen de vereisten van de klant, bepalen de scope van het project en stellen een gedetailleerde offerte op die de kosten en de tijdlijn van het project weergeeft.
 
 Extern:
-- Boekhouding
+- Boekhouding: De boekhoudingstaken van het bedrijf worden uitbesteed aan externe boekhoudprofessionals. Zij zijn verantwoordelijk voor het bijhouden van financiële records, het opstellen van financiële overzichten en het indienen van belastingaangiften namens het bedrijf.
 
