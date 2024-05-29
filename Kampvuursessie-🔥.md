@@ -1,6 +1,7 @@
 ## Hoe heb je de samenwerking ervaren
 
 Joelle:
+De samenwerking heb ik als gewoonlijk weer als fantastisch beschouwd. We hebben voor dit project goed gebruik gemaakt van elkaars kwaliteiten. Elkaar goed geholpen als we ergens op vast liepen. En ondanks dat ik een periode druk was met mijn verhuizing kan ik het erg waarderen van je dat ik wat meer afwezig was dan gepland. 
 
 Rosa:
 
@@ -9,6 +10,8 @@ Rosa:
 Joelle:
 
 Tip:
+- Ik ben heel erg trots dat je de nieuwe klant massagepraktijk Amy de Wit heb binnengehaald. Dit is tegelijkertijd een groot project, waar we veel vanuit kunnen leren.
+- Het is leuk om te zien dat je ook in je vrije tijd bezig bent met netwerken om nieuwe klanten binnen te halen. Ik zie dat je erg gemotiveerd bent om van ons bedrijf een succes te maken!
 
 Top:
 
