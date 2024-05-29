@@ -13,7 +13,7 @@ Top:
 - Het is leuk om te zien dat je ook in je vrije tijd bezig bent met netwerken om nieuwe klanten binnen te halen. Ik zie dat je erg gemotiveerd bent om van ons bedrijf een succes te maken!
 
 Tip:
-- We zijn allebei erg fan van mr boost, maar probeer inspiratie ook te halen vanuit andere ondernemers of websites.
+- We zijn allebei erg fan van mr boost, maar probeer inspiratie ook te halen vanuit andere ondernemers of websites. Je bent namelijk zelf creatief genoeg.
 
 ## Bespreek gezamenlijke afspraken
 Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om een duidelijkere onderlinge taakverdeling te maken. Dit gaan wij toepassen in alle projecten die nog volgen. De taakverdeling betekent dat iemand eindverantwoordelijke is. Dus het betekent niet dat alles individueel word gemaakt en bepaald. 
