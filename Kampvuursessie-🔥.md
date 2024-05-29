@@ -8,12 +8,12 @@ Rosa:
 ## Schrijf tips en tops naar elkaar
 
 Joelle:
-
-Tip:
+Top:
 - Ik ben heel erg trots dat je de nieuwe klant massagepraktijk Amy de Wit heb binnengehaald. Dit is tegelijkertijd een groot project, waar we veel vanuit kunnen leren.
 - Het is leuk om te zien dat je ook in je vrije tijd bezig bent met netwerken om nieuwe klanten binnen te halen. Ik zie dat je erg gemotiveerd bent om van ons bedrijf een succes te maken!
 
-Top:
+Tip:
+- We zijn allebei erg fan van mr boost, maar probeer inspiratie ook te halen vanuit andere ondernemers of websites.
 
 ## Bespreek gezamenlijke afspraken
 Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om een duidelijkere onderlinge taakverdeling te maken. Dit gaan wij toepassen in alle projecten die nog volgen. De taakverdeling betekent dat iemand eindverantwoordelijke is. Dus het betekent niet dat alles individueel word gemaakt en bepaald. 
