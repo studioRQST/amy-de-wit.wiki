@@ -38,7 +38,10 @@ Joelle:
 3. Geen problemen.
 
 ## 17-04
-Vandaag hebben we gezamenlijk gewerkt aan opdrachten voor de minor ondernemerschap. 
+Vandaag hebben we gezamenlijk gewerkt aan opdrachten voor de minor ondernemerschap.
+
+## 18-04
+Meeting gehad met Amy wat betreft het ontwerp van haar website.
 
 ## 19-04
 Vandaag hebben we niet aan het project gewerkt, Joelle zat in een verhuizing. 
