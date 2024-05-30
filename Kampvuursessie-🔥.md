@@ -1,9 +1,14 @@
 ## Hoe heb je de samenwerking ervaren
 
 Joelle:
+
 De samenwerking heb ik als gewoonlijk weer als fantastisch beschouwd. We hebben voor dit project goed gebruik gemaakt van elkaars kwaliteiten. Elkaar goed geholpen als we ergens op vast liepen. En ondanks dat ik een periode druk was met mijn verhuizing kan ik het erg waarderen van je dat ik wat meer afwezig was dan gepland. 
 
 Rosa:
+
+De samenwerking voor dit project heb ik als geweldig ervaren. Het is leuk om te zien hoe we van elkaar leren en elkaar continu op de hoogte houden van nieuwe ontwikkelingen. Jij leert mij, en andersom ook. Onze samenwerking op het gebied van code was opnieuw fantastisch.
+
+Voor het opzetten van het project gingen we samen zitten en bespraken we alles grondig. Dit omvatte zowel het ontwerpproces voor Amy's website, de global.css, de mappenstructuur, enzovoort. Deze gezamenlijke aanpak zorgde voor een sterke start, en we konden het project supersnel live krijgen. Hierdoor hebben we nu een zeer tevreden klant, wat ik superleuk vind!
 
 ## Schrijf tips en tops naar elkaar
 
