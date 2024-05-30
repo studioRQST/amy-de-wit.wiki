@@ -1,17 +1,13 @@
-### Daily Standups voor Project Massagepraktijk Amy de Wit
+# Daily Standups voor Project Massagepraktijk Amy de Wit
 
 **Projectteam: Studio RQST - Rosa & Joelle**
 
 **Project: Nieuwe website voor Massagepraktijk Amy de Wit**
 
----
-
 ### Samenvatting van de Samenwerking
 Wij hebben dagelijks kort maar efficiënt overlegd om het project soepel te laten verlopen. Door een gestructureerde aanpak en goede communicatie hebben we elk obstakel overwonnen en de taken tijdig afgerond. De documentatie toont aan dat wij actief betrokken waren en bijdroegen aan het succes van het project voor Massagepraktijk Amy de Wit.
 
-
-***
-
+---
 
 #### 10-04
 **Rosa:**
