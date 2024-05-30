@@ -6,6 +6,13 @@
 
 ---
 
+### Samenvatting van de Samenwerking
+Wij hebben dagelijks kort maar efficiënt overlegd om het project soepel te laten verlopen. Door een gestructureerde aanpak en goede communicatie hebben we elk obstakel overwonnen en de taken tijdig afgerond. De documentatie toont aan dat wij actief betrokken waren en bijdroegen aan het succes van het project voor Massagepraktijk Amy de Wit.
+
+
+***
+
+
 #### 10-04
 **Rosa:**
 1. Wat heb ik kunnen doen sinds de vorige meeting?
@@ -206,6 +213,3 @@
 - Website is af, alleen nog even wachten op de nieuwe foto's. Hierna kan de website live gezet worden.
 
 ---
-
-### Samenvatting van de Samenwerking
-**Wij hebben dagelijks kort maar efficiënt overlegd om het project soepel te laten verlopen. Door een gestructureerde aanpak en goede communicatie hebben we elk obstakel overwonnen en de taken tijdig afgerond. De documentatie toont aan dat wij actief betrokken waren en bijdroegen aan het succes van het project voor Massagepraktijk Amy de Wit.**
