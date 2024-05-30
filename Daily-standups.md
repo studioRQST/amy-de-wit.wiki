@@ -43,16 +43,26 @@ Vandaag hebben we gezamenlijk gewerkt aan opdrachten voor de minor ondernemersch
 ## 19-04
 Vandaag hebben we niet aan het project gewerkt, Joelle zat in een verhuizing. 
 
-## 23-04
+## 22-04
 Rosa:
+1. Begonnen met het responsive maken van de website.
+2. De homepagina volledig responsive hebben voor alle schermformaten
+3. De intro-container op de homepagina mooi responsive krijgen, inmiddels opgelost door middel van een max-width.
 
 Joelle
 1. Vandaag zijn we begonnen met het responsive maken van Amy's website.
 2. Tablet wil ik af hebben zodat ik aan de grotere schermen kan werken.
 3. Geen problemen.
 
+## 23-04
+
+Tussenassessment Minor Ondernemenschap
+
 ## 24-04 
 Rosa:
+1. Homepagina is volledig responsive
+2. Over mij pagina volledig responsive maken
+3. Geen problemen.
 
 Joelle:
 1. Tablet is inmiddels af. 
@@ -60,35 +70,52 @@ Joelle:
 3. Het was weer even wennen omdat het vorige project wij desktop first was gebouwd. Maar na even inkomen kon ik weer soepel te werk.
 
 ## 26-04
+
 Rosa:
+1. Alle pagina's waar ik verantwoordelijk voor was bijna volledig responsive gemaakt.
+2. Animaties bouwen voor een betere en leukere gebruikerservaring.
+3. Social media up to date houden van ons bedrijf
 
 Joelle: 
-1. Ik heb wat kleine aanpassingen gedaan aan het project studio RQST en aan de SEO gewerkt.
-2. Ik ga verder met het responsive maken van de website van Amy/
+1. Ik heb wat kleine aanpassingen gedaan aan de website van studio RQST en aan de SEO gewerkt.
+2. Ik ga verder met het responsive maken van de website van Amy.
 3. Geen problemen.
-
 
 ## 29-04
 Rosa:
+1. Mini animaties al toegevoegd
+2. Homepage volledige focus op animatie
+3. Geen problemen.
 
 Joelle:
-1. Het responsive maken van de gehele website hebben we vandaag af gekregen.
-2. Nu gaan we verder met het animeren van de website.
+1. Het responsive maken van de gehele website hebben we af gekregen.
+2. Nu ga ik verder met het animeren van de website.
 3. Geen problemen
 
-## 01-04
+## 01-05
+
 Rosa:
+1. Leuke animaties op de website toegevoegd door middel van GSAP 
+2. Vandaag even niks, ivm met mijn 22e levensjaar!
+3. Geen problemen
 
 Joelle: 
 1. Nog steeds druk bezig met het animeren van de website met GSAP.
 2. Snel verder met de animaties.
-3. Een leuke animatie kunnen maken on scroll waarmee die een tekst vult met een andere kleur, heb een klein beetje moeite dit geschikt te kunnen krijgen 
-   voor mobile.
+3. Een leuke animatie kunnen maken on scroll waarmee die een tekst vult met een andere kleur, heb een klein beetje moeite dit geschikt te kunnen krijgen voor mobile.
 
-03-05
+## 03-05
+
 Rosa:
+1. Alle animaties zijn af en SEO op de pagina's beschreven
+2. Amy helpen met het schrijven van haar algemene voorwaarden
+3. Wachten op de nieuwe foto's van Amy voor op de website.
 
 Joelle:
 1. Alle animaties zijn af.
 2. Een plan maken voor de laatste puntjes op de i. 
 3. Liep nergens tegen aan. 
+
+## 06-05
+
+Website is af, alleen nog even wachten op de nieuwe foto's. Hierna kan de website live gezet worden. 
