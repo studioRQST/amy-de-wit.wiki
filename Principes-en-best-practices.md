@@ -1,6 +1,6 @@
 # Principes, Standaarden en Best Practices toegepast op Amy's Website 🚀
 
-### Samenvatting
+### Inleiding
 
 **Deze documentatie biedt een uitgebreide beschrijving van hoe we principes, standaarden en best practices hebben toegepast om een hoogwaardige website voor Amy te creëren. Elk aspect van de ontwikkeling is zorgvuldig ontworpen en geïmplementeerd om een optimale gebruikerservaring en betere zoekmachineprestaties te garanderen.**
 
