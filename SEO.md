@@ -40,7 +40,25 @@ Meta tags helpen zoekmachines om de inhoud en het onderwerp van een webpagina be
 
 - Openingstijden tags: kan bijdragen aan lokale SEO door gebruikers en zoekmachines te informeren over de openingstijden van je bedrijf. Dit kan helpen bij het verbeteren van de zichtbaarheid van je bedrijf in lokale zoekresultaten.
 
-## Het maken van een sitemap
+## 3. Het maken van een sitemap
 Een sitemap is een bestand dat de volledige structuur van een website beschrijft, inclusief de URL's van alle pagina's en belangrijke metadata zoals de laatste wijzigingsdatum, de frequentie van wijzigingen en de prioriteit van de pagina's. Sitemaps zijn meestal in XML-formaat en zijn bedoeld om zoekmachines te helpen bij het efficiënt crawlen en indexeren van de inhoud van een website.
 
 Crawlen is het proces waarbij zoekmachines zoals Google, Bing, en andere, gebruik maken van geautomatiseerde programma's (ook wel bekend als spiders, bots, of crawlers) om het web te verkennen en informatie van websites te verzamelen. Crawlen is de eerste stap in het indexeringsproces. Zonder crawlen kan een pagina niet worden geïndexeerd, wat betekent dat deze niet in de zoekresultaten zal verschijnen. Indexeren is het proces waarbij zoekmachines de informatie die ze hebben verzameld tijdens het crawlen van webpagina's, organiseren en opslaan in een database. Dit stelt de zoekmachines in staat om snel en efficiënt relevante zoekresultaten aan gebruikers te presenteren wanneer zij zoekopdrachten uitvoeren.
+
+Om een sitemap aan te maken in Nuxt 3 hebben we de volgende command uitgevoerd om het toe te voegen aan de modules:
+```
+npm install @nuxtjs/sitemap --save-dev
+```
+
+Om bepaalde pagina's uit te sluiten van de sitemap hebben we de volgende code toegevoegd aan nuxt.config.ts bestand:
+```
+sitemap: {
+        exclude: [
+            '/404',
+            '/algemene-voorwaarden',
+            '/succes-page-form',
+        ],
+```
+
+De resultaten van de sitemap zijn als volgt: 
+![image](https://github.com/studioRQST/amy-de-wit/assets/96306220/6fa8fa57-b194-4e2c-bb73-e1c31df0f8b1)
