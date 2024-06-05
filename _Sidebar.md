@@ -18,7 +18,7 @@
 5. [Testen](./5.-Testen)
 
 - [SEO](./SEO)
-- [Principes en Best-practices](./Principes-en-best-practices)
+- [Principes en Best-Practices](./Principes-en-best-practices)
 
 ## 🤝 Samenwerking Studio RQST
 
