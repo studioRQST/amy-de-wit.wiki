@@ -17,8 +17,6 @@ Daarnaast merkten we op dat haar pagina is geblokkeerd voor indexering, waardoor
 
 ## Verbeteringsplan
 
-<img width="800" alt="Schermafbeelding 2024-03-29 om 13 45 41" src="https://github.com/rosahoffer/RQST/assets/112861375/e9693ea7-10a3-4fb4-978c-9d80a7434cfa">
-
 Na de analyse hebben we een gedetailleerd verbeteringsplan opgesteld om Amy's website te optimaliseren voor een betere vindbaarheid op Google. Gelukkig hebben we al ervaring met het oplossen van dergelijke problemen, aangezien onze eigen website goed scoort op alle genoemde aspecten. Dit hebben we ook aan Amy laten zien; ze was onder de indruk van de resultaten die we behaalden en begreep daardoor beter wat we bedoelden. Door onze eigen successen te tonen, kreeg Amy meer vertrouwen in onze capaciteiten. 
 
 Hier zijn enkele belangrijke stappen die we hebben genomen:
@@ -37,7 +35,7 @@ Het gebruik van Nuxt 3 kan om verschillende redenen goed zijn voor SEO (Search E
 ### 2. Het gebruik van meta tags
 Meta tags helpen zoekmachines om de inhoud en het onderwerp van een webpagina beter te begrijpen, wat kan leiden tot een hogere ranking in zoekresultaten. De volgende meta tags hebben we toegepast voor de website van Amy:
 
-```
+```html
       <meta name="description" content="Ontdek de kracht van lymfedrainage en sportmassage voor optimaal herstel bij Massagepraktijk Amy de Wit. Laat mij 
       je begeleiden op een reis van herstel en vernieuwing in Hem.">
       <meta name="keywords" content="lymfedrainage, sportmassage, voetreflex, Amy de Wit, massage, massagepraktijk">
