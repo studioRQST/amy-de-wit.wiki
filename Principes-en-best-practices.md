@@ -1,5 +1,9 @@
 # Principes, Standaarden en Best Practices toegepast op Amy's Website 🚀
 
+### Samenvatting
+
+**Deze documentatie biedt een uitgebreide beschrijving van hoe we principes, standaarden en best practices hebben toegepast om een hoogwaardige website voor Amy te creëren. Elk aspect van de ontwikkeling is zorgvuldig ontworpen en geïmplementeerd om een optimale gebruikerservaring en betere zoekmachineprestaties te garanderen.**
+
 ### 1. Gebruik van Gestandaardiseerde Frameworks en Tools 🛠️
 Voor de ontwikkeling van Amy's website hebben we gekozen voor een gestandaardiseerde set van frameworks en tools om een gestructureerde en efficiënte ontwikkelomgeving te waarborgen:
 - **Nuxt.js Framework**: Dit krachtige framework biedt een gestructureerde basis voor het bouwen van Vue.js applicaties, met ingebouwde ondersteuning voor server-side rendering (SSR) en statische sitegeneratie.
@@ -42,11 +46,3 @@ Om de vindbaarheid van de website in zoekmachines te verbeteren, hebben we versc
 - **Schone URL's**: We hebben gezorgd voor schone en leesbare URL's die de inhoud van de pagina's weerspiegelen.
 - **Gebruik van Nuxt 3 Framework**: Dit framework biedt uitstekende ondersteuning voor SEO door server-side rendering en statische sitegeneratie, wat zorgt voor betere indexering door zoekmachines.
 - **Aanmaken van een Sitemap**: Een sitemap helpt zoekmachines om de site efficiënt te crawlen en indexeren. We hebben de sitemap gegenereerd en geconfigureerd om specifieke pagina's uit te sluiten voor een optimale indexering.
-
-### Resultaten en Prestatiemetingen 📊
-- **PageSpeed Insights Scores**: De website behaalt hoge scores voor zowel mobiele als desktopversies, wat wijst op een uitstekende optimalisatie voor snelheid en prestaties.
-- **Google Zoekresultaten**: De website is goed vindbaar op relevante zoektermen zoals "massage Amy de Wit", met voortdurende inspanningen om de positie verder te verbeteren.
-
-Door deze maatregelen hebben we de online vindbaarheid en prestaties van Amy's website aanzienlijk verbeterd, wat haar helpt meer klanten te bereiken en haar bedrijf te laten groeien.
-
-Deze documentatie biedt een uitgebreide beschrijving van hoe we principes, standaarden en best practices hebben toegepast om een hoogwaardige website voor Amy te creëren. Elk aspect van de ontwikkeling is zorgvuldig ontworpen en geïmplementeerd om een optimale gebruikerservaring en betere zoekmachineprestaties te garanderen.
