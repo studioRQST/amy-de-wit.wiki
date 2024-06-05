@@ -17,6 +17,7 @@ Om ervoor te zorgen dat de website er goed uitziet en goed functioneert op versc
 - **Mobile-First Benadering**: We zijn gestart met het ontwerpen voor mobiele apparaten en hebben vervolgens media queries en flexibele lay-outs toegevoegd om de ervaring op grotere schermen te verbeteren.
 - **Media Queries**: Door gebruik te maken van media queries zoals `@media (min-width: 40rem)`, `@media (min-width: 60rem)`, en `@media (min-width: 80rem)`, hebben we een consistente gebruikerservaring geboden ongeacht het apparaat.
 
+Afbeelding: Mockup van Amy's website, waarbij responsief ontwerp en animaties duidelijk zichtbaar zijn.
 
 ![mockup-amydewit-website](https://github.com/studioRQST/amy-de-wit/assets/112861375/cf8a5e27-d5e1-4f5e-9ee9-a6ac8d7af33c)
 
