@@ -5,7 +5,7 @@ In dit document zullen we de stappen bespreken die we hebben genomen om de vindb
 
 ## Analyse van Amy's Websiteprestaties
 
-Tijdens het eerste gesprek bracht Amy de vraag naar voren of wij haar vindbaarheid op Google konden verbeteren, omdat zij nu niet vindbaar was. Deze uitdaging pakten we met enthousiasme op, en we zijn vastbesloten haar hierbij te ondersteunen. Om te begrijpen waarom haar website momenteel niet goed presteert, hebben we een inspectie uitgevoerd van haar huidige website. De resultaten waren teleurstellend: Amy's website scoorde laag op alle belangrijke aspecten, met een performance score van 71, toegankelijkheid 86 en SEO slechts 75.
+Tijdens het eerste gesprek bracht Amy de vraag naar voren of wij haar vindbaarheid op Google konden verbeteren, omdat zij nu niet vindbaar was. Om te begrijpen waarom haar website momenteel niet goed presteert, hebben we een inspectie uitgevoerd van haar huidige website. De resultaten waren teleurstellend: Amy's website scoorde laag op alle belangrijke aspecten, met een performance score van 71, toegankelijkheid 86 en SEO slechts 75.
 
 **Website Analyse van Pagespeed Insights**
 
