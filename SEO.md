@@ -30,7 +30,7 @@ Het gebruik van Nuxt 3 kan om verschillende redenen goed zijn voor SEO (Search E
 
 - Nuxt 3 helpt bij het optimaliseren van je site voor mobiele apparaten. Aangezien zoekmachines zoals Google mobile-first indexering gebruiken, is het hebben van een mobiele-vriendelijke site essentieel voor goede SEO-prestaties.
 
-### 2. Het gebruik van meta tags
+### 2. Het gebruik van META tags
 Meta tags helpen zoekmachines om de inhoud en het onderwerp van een webpagina beter te begrijpen, wat kan leiden tot een hogere ranking in zoekresultaten. De volgende meta tags hebben we toegepast voor de website van Amy:
 
 ```html
@@ -59,7 +59,7 @@ Meta tags helpen zoekmachines om de inhoud en het onderwerp van een webpagina be
 
 - Openingstijden tags: kan bijdragen aan lokale SEO door gebruikers en zoekmachines te informeren over de openingstijden van je bedrijf. Dit kan helpen bij het verbeteren van de zichtbaarheid van je bedrijf in lokale zoekresultaten.
 
-### 3. Het maken van een sitemap
+### 3. Het opzetten van een Sitemap
 Een sitemap is een bestand dat de volledige structuur van een website beschrijft, inclusief de URL's van alle pagina's en belangrijke metadata zoals de laatste wijzigingsdatum, de frequentie van wijzigingen en de prioriteit van de pagina's. Sitemaps zijn meestal in XML-formaat en zijn bedoeld om zoekmachines te helpen bij het efficiënt crawlen en indexeren van de inhoud van een website.
 
 Crawlen is het proces waarbij zoekmachines zoals Google, Bing, en andere, gebruik maken van geautomatiseerde programma's (ook wel bekend als spiders, bots, of crawlers) om het web te verkennen en informatie van websites te verzamelen. Crawlen is de eerste stap in het indexeringsproces. Zonder crawlen kan een pagina niet worden geïndexeerd, wat betekent dat deze niet in de zoekresultaten zal verschijnen. Indexeren is het proces waarbij zoekmachines de informatie die ze hebben verzameld tijdens het crawlen van webpagina's, organiseren en opslaan in een database. Dit stelt de zoekmachines in staat om snel en efficiënt relevante zoekresultaten aan gebruikers te presenteren wanneer zij zoekopdrachten uitvoeren.
