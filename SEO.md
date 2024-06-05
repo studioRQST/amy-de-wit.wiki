@@ -62,3 +62,13 @@ sitemap: {
 
 De resultaten van de sitemap zijn als volgt: 
 ![image](https://github.com/studioRQST/amy-de-wit/assets/96306220/6fa8fa57-b194-4e2c-bb73-e1c31df0f8b1)
+
+4. Resultaten
+Als we de website van Amy testen via PageSpeed Insights is de score voor mobile en desktop als volgt:
+![image](https://github.com/studioRQST/amy-de-wit/assets/96306220/0c553d06-ef3c-4597-ad90-48cf6e40b97a)
+
+Op Google zelf is de website van Amy ook te vinden als je zoekt op massage Amy de Wit: 
+![image](https://github.com/studioRQST/amy-de-wit/assets/96306220/c870ccda-286e-446c-bb23-e4f659b25a5e)
+
+Op de zoekresultaten Amy de Wit is de website ook al te vinden. Wel op een lage positie. Voor de komende weken blijven we werken aan de SEO om de positie van de website van Amy de Wit te verbeteren op Google.
+
