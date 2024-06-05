@@ -17,9 +17,7 @@ Daarnaast merkten we op dat haar pagina is geblokkeerd voor indexering, waardoor
 
 ## Verbeteringsplan
 
-Na de analyse hebben we een gedetailleerd verbeteringsplan opgesteld om Amy's website te optimaliseren voor een betere vindbaarheid op Google. Gelukkig hebben we al ervaring met het oplossen van dergelijke problemen, aangezien onze eigen website goed scoort op alle genoemde aspecten. Dit hebben we ook aan Amy laten zien; ze was onder de indruk van de resultaten die we behaalden en begreep daardoor beter wat we bedoelden. Door onze eigen successen te tonen, kreeg Amy meer vertrouwen in onze capaciteiten. 
-
-Hier zijn enkele belangrijke stappen die we hebben genomen:
+Na de analyse hebben we een gedetailleerd verbeteringsplan opgesteld om Amy's website te optimaliseren voor een betere vindbaarheid op Google. Gelukkig hebben we al ervaring met het oplossen van dergelijke problemen, aangezien onze eigen website goed scoort op alle genoemde aspecten. Dit hebben we ook aan Amy laten zien; ze was onder de indruk van de resultaten die we behaalden en begreep daardoor beter wat we bedoelden. Door onze eigen successen te tonen, kreeg Amy meer vertrouwen in onze capaciteiten. Hier zijn enkele belangrijke stappen die we hebben genomen:
 
 ### 1. Het gebruiken van het framework Nuxt 3
 Het gebruik van Nuxt 3 kan om verschillende redenen goed zijn voor SEO (Search Engine Optimization). Nuxt.js is een framework gebaseerd op Vue.js dat speciaal ontworpen is voor server-side rendering (SSR) en statische sitegeneratie (SSG).
