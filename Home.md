@@ -49,5 +49,6 @@ Maak kennis met het team achter dit project:
 
 - [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
 - [Studio RQST](https://www.rqst.studio)
+- [Feedback Amy](./Feedback-Amy)
 
 Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt. Als je vragen hebt of aanvullende informatie nodig hebt, aarzel dan niet om contact met ons op te nemen.
