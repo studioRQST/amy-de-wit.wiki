@@ -17,7 +17,8 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
-
+- [SEO](./SEO)  
+- [Principes en Best-Practices](./Principes-en-best-practices) 
 
 ## 🤝 Samenwerking Studio RQST
 
