@@ -18,10 +18,9 @@ Volg de development-lifecycle van het project:
 
 ## 🤝 Samenwerking Studio RQST
 
-Leer meer over onze samenwerking van Studio RQST
-
-   - [Daily Stand-ups](./Daily-Standups) 
-   - [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)
+- [Daily Stand-ups](./Daily-Standups) 
+- [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)
+- [Rolverdeling](./Rolverdeling)
 
 **Projectleden** 👥
 
