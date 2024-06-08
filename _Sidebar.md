@@ -1,15 +1,14 @@
-<h1>
-  <a href="../wiki">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rosahoffer/amy-de-wit/assets/112861375/d80ef872-d5be-49bd-9ee1-347dd38bf2ad">
-      <img src="https://github.com/rosahoffer/amy-de-wit/assets/112861375/d80ef872-d5be-49bd-9ee1-347dd38bf2ad">
-    </picture>
-  </a>
-</h1>
+# Welkom bij de Wiki van Massagepraktijk Amy de Wit
 
-[🏠 Home](./home)  
+## ℹ️ Over Massagepraktijk Amy de Wit
 
-## 🔃 DLC
+Welkom bij de wiki van ons project! Deze wiki biedt gedetailleerde informatie en richtlijnen over de ontwikkeling en het gebruik van de website van Massagepraktijk Amy de Wit. Hier vind je alles wat je moet weten om bij te dragen aan en te profiteren van onze website.
+
+## 📑 Projectdocumentatie
+
+Hier is een overzicht van de belangrijkste secties in onze wiki:
+
+Volg de development-lifecycle van het project:
 
 1. [Analyseren](./1.-Analyseren)  
 2. [Ontwerpen](./2.-Ontwerpen)  
@@ -17,16 +16,42 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
-- [SEO](./SEO)
-- [Principes en Best-Practices](./Principes-en-best-practices)
+## 🔍 SEO en Best Practices
+
+In deze secties vind je waardevolle informatie over hoe je de zichtbaarheid en prestaties van de website kunt optimaliseren:
+
+- [SEO](./SEO)  
+  Leer hoe je de website kunt optimaliseren voor zoekmachines, inclusief het gebruik van trefwoorden, metatags en het verbeteren van de laadsnelheid.
+
+- [Principes en Best-Practices](./Principes-en-best-practices)  
+  Ontdek de beste methoden en richtlijnen voor het ontwikkelen van een gebruiksvriendelijke, toegankelijke en responsieve website.
 
 ## 🤝 Samenwerking Studio RQST
 
-- [Daily Stand-ups](./Daily-Standups) 
-- [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)
-- [Rolverdeling](./Rolverdeling)
+Effectieve samenwerking is de sleutel tot succes. Hier vind je informatie over onze samenwerkingsmethoden:
 
-## ✨ Extra’s
+- [Daily Stand-ups](./Daily-Standups)  
+  Dagelijkse korte vergaderingen om de voortgang te bespreken en eventuele obstakels te identificeren.
+
+- [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)  
+  Reflectie over de samenwerking van dit project
+
+- [Rolverdeling](./Rolverdeling)  
+  Overzicht van de taken en verantwoordelijkheden binnen het project.
+
+**Projectleden** 👥
+
+Maak kennis met het team achter dit project:
+
+* Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)
+
+## 🌟 Extra’s
 
 - [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
 - [Studio RQST](https://www.rqst.studio)
+
+Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt. Als je vragen hebt of aanvullende informatie nodig hebt, aarzel dan niet om contact met ons op te nemen.
+
+---
+
+Is er nog iets specifieks dat je verder wilt uitbreiden of toevoegen?
