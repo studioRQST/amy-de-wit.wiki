@@ -23,7 +23,7 @@
 ## 🤝 Samenwerking Studio RQST
 
 - [Daily Stand-ups](./Daily-Standups) 
-- [Kampvuursessie](./Samenwerking-met-Joell%C3%AB) 
+- [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5) 
 - [Rolverdeling](./Rolverdeling-Studio-RQST)
 
 ## ✨ Extra’s
