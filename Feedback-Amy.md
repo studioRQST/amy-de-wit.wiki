@@ -73,7 +73,7 @@ Dit document geeft een overzicht van het feedback- en ontwikkelproces van de nie
 - **Studio RQST:** Informeerde Amy over de verbeterde vindbaarheid van de website op Google.
 - **Amy:** Reageerde positief op de zichtbaarheid.
 
-### Conclusie
+## Conclusie
 Amy was gedurende het gehele proces betrokken en gaf constructieve feedback, wat resulteerde in een website die aan haar verwachtingen voldoet. De communicatie verliep soepel en effectief, wat bijdroeg aan een succesvolle oplevering van het project. De website is nu live en Amy is tevreden met het eindresultaat. 👩‍💻🎉
 
 ## Aanbevelingen voor de Toekomst
