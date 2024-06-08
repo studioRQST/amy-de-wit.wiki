@@ -24,6 +24,7 @@
 
 - [Daily Stand-ups](./Daily-Standups) 
 - [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)
+- [Rolverdeling](./Rolverdeling)
 
 ## ✨ Extra’s
 
