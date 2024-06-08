@@ -1,3 +1,7 @@
+Natuurlijk, hier is de bijgewerkte versie van je welkomst wiki met extra informatie en de nieuwe pagina's over SEO en best practices:
+
+---
+
 # Welkom bij de Wiki van Massagepraktijk Amy de Wit
 
 ## ℹ️ Over Massagepraktijk Amy de Wit
@@ -34,7 +38,7 @@ Effectieve samenwerking is de sleutel tot succes. Hier vind je informatie over o
   Dagelijkse korte vergaderingen om de voortgang te bespreken en eventuele obstakels te identificeren.
 
 - [Kampvuursessie](./Kampvuursessie-%F0%9F%94%A5)  
-  Reflectie over de samenwerking van dit project
+  Reflectie over de samenwerking in dit project
 
 - [Rolverdeling](./Rolverdeling)  
   Overzicht van de taken en verantwoordelijkheden binnen het project.
@@ -51,7 +55,3 @@ Maak kennis met het team achter dit project:
 - [Studio RQST](https://www.rqst.studio)
 
 Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt. Als je vragen hebt of aanvullende informatie nodig hebt, aarzel dan niet om contact met ons op te nemen.
-
----
-
-Is er nog iets specifieks dat je verder wilt uitbreiden of toevoegen?
