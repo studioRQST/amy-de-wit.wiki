@@ -1,4 +1,4 @@
-# Een verslag van alle feedbacks die we kregen van Amy
+# 📝 Een verslag van alle feedbacks die we kregen van Amy
 
 ## Inleiding
 Dit document geeft een overzicht van het feedback- en ontwikkelproces van de nieuwe website voor Amy de Wit. De feedback van Amy is verzameld via WhatsApp-gesprekken en is hieronder duidelijk gedocumenteerd.
@@ -74,4 +74,8 @@ Dit document geeft een overzicht van het feedback- en ontwikkelproces van de nie
 - **Amy:** Reageerde positief op de zichtbaarheid.
 
 ### Conclusie
-Amy was gedurende het gehele proces betrokken en gaf constructieve feedback, wat resulteerde in een website die aan haar verwachtingen voldoet. De communicatie verliep soepel en effectief, wat bijdroeg aan een succesvolle oplevering van het project. De website is nu live en Amy is tevreden met het eindresultaat.
+Amy was gedurende het gehele proces betrokken en gaf constructieve feedback, wat resulteerde in een website die aan haar verwachtingen voldoet. De communicatie verliep soepel en effectief, wat bijdroeg aan een succesvolle oplevering van het project. De website is nu live en Amy is tevreden met het eindresultaat. 👩‍💻🎉
+
+## Aanbevelingen voor de Toekomst
+- **Regelmatige updates:** Blijf de website regelmatig bijwerken met nieuwe content en foto's.
+- **SEO-optimalisatie:** Zorg ervoor dat de website blijft voldoen aan de nieuwste SEO-richtlijnen om de vindbaarheid te vergroten.
